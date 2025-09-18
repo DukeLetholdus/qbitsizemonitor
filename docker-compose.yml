@@ -4,9 +4,9 @@ services:
     container_name: qbdm
     environment:
       # QBITTORRENT
-      - QB_URL=http://20.0.2.102:9200/
-      - QB_USER=admin
-      - QB_PASS=nQ6FJ5tkjWBuRwVryqMp
+      - QB_URL=
+      - QB_USER=
+      - QB_PASS=
       - DOWNLOAD_PATH=/downloads
       - FREE_SPACE_THRESHOLD_GB=8
       - FREE_SPACE_MARGIN_GB=2
