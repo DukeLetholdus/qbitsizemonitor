@@ -1,0 +1,30 @@
+services:
+  qbdm:
+    build: ./app
+    container_name: qbdm
+    environment:
+      # QBITTORRENT
+      - QB_URL=http://20.0.2.102:9200/
+      - QB_USER=admin
+      - QB_PASS=nQ6FJ5tkjWBuRwVryqMp
+      - DOWNLOAD_PATH=/downloads
+      - FREE_SPACE_THRESHOLD_GB=8
+      - FREE_SPACE_MARGIN_GB=2
+      - INTERVAL=60
+      # NOTIFICATION
+      - NOTIFICATION_SERVICE=
+      - NOTIFICATION_TITLE=
+      - GOTIFY_URL=
+      - GOTIFY_TOKEN=
+      - GOTIFY_PRIO=
+      - NTFY_URL=
+      - NTFY_TOPIC=
+      - PUSHOVER_TOKEN=
+      - PUSHOVER_USER=
+      # GENERAL
+      - TZ=Europe/Amsterdam
+
+    volumes:
+      - ./data:/downloads:rw
+    restart: unless-stopped
+    stop_grace_period: 2s
